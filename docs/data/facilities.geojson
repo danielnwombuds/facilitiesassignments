@@ -1356,31 +1356,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.329252,
-          48.464125
-        ]
-      },
-      "properties": {
-        "name": "Creekside Continuing Care Community",
-        "type": "Residential Care",
-        "subtype": "Assisted Living Facility",
-        "address": "400 Gilkey Rd, Burlington, WA",
-        "city": "Burlington",
-        "county": "Skagit",
-        "assignee": "Unassigned",
-        "color": "Grey",
-        "reports_location": "https://fortress.wa.gov/dshs/adsaapps/lookup/BHForms.aspx?lic=2316",
-        "service_disclosure": "",
-        "beds": "101",
-        "specialties": "",
-        "facility_poc": "Bowman, Catherine"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -123.020889,
           48.530852
         ]
@@ -2974,6 +2949,31 @@
         "beds": "6",
         "specialties": "Mental Health, Dementia, Developmental Disabilities",
         "facility_poc": "Masombo, Lydia"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.329252,
+          48.464125
+        ]
+      },
+      "properties": {
+        "name": "Creekside Continuing Care Community",
+        "type": "Residential Care",
+        "subtype": "Assisted Living Facility",
+        "address": "400 Gilkey Rd, Burlington, WA",
+        "city": "Burlington",
+        "county": "Skagit",
+        "assignee": "Unassigned",
+        "color": "Grey",
+        "reports_location": "https://fortress.wa.gov/dshs/adsaapps/lookup/BHForms.aspx?lic=2802",
+        "service_disclosure": "",
+        "beds": "101",
+        "specialties": "",
+        "facility_poc": "Bowman, Catherine"
       }
     }
   ],
