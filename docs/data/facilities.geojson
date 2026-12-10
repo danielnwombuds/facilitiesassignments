@@ -2975,10 +2975,35 @@
         "specialties": "",
         "facility_poc": "Bowman, Catherine"
       }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.528218,
+          48.781358
+        ]
+      },
+      "properties": {
+        "name": "Bellingham Adult Family Homes 2",
+        "type": "Residential Care",
+        "subtype": "Adult Family Home",
+        "address": "3411 Hollywood Ave, Bellingham, WA",
+        "city": "Bellingham",
+        "county": "Whatcom",
+        "assignee": "Unassigned",
+        "color": "Grey",
+        "reports_location": "https://fortress.wa.gov/dshs/adsaapps/lookup/AFHForms.aspx?lic=759512",
+        "service_disclosure": "https://fortress.wa.gov/dshs/adsaapps/lookup/AFHServices.aspx?lic=759512",
+        "beds": "6",
+        "specialties": "Mental Health, Dementia",
+        "facility_poc": "ANTON, CONSTANTIN"
+      }
     }
   ],
   "metadata": {
-    "feature_count": 119,
+    "feature_count": 120,
     "skipped_rows": 0
   }
 }
