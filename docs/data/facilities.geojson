@@ -1856,31 +1856,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.318799,
-          48.476008
-        ]
-      },
-      "properties": {
-        "name": "Homeplace Respite",
-        "type": "Residential Care",
-        "subtype": "Assisted Living Facility",
-        "address": "112 N SKAGIT ST, BURLINGTON, WA",
-        "city": "BURLINGTON",
-        "county": "Skagit",
-        "assignee": "Unassigned",
-        "color": "Grey",
-        "reports_location": "https://fortress.wa.gov/dshs/adsaapps/lookup/BHForms.aspx?lic=2786",
-        "service_disclosure": "",
-        "beds": "16",
-        "specialties": "",
-        "facility_poc": "Croney, Harold"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -122.436207,
           48.963127
         ]
@@ -2999,6 +2974,31 @@
         "beds": "6",
         "specialties": "Mental Health, Dementia",
         "facility_poc": "ANTON, CONSTANTIN"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.318799,
+          48.476008
+        ]
+      },
+      "properties": {
+        "name": "Homeplace Respite",
+        "type": "Residential Care",
+        "subtype": "Assisted Living Facility",
+        "address": "112 N SKAGIT ST, BURLINGTON, WA",
+        "city": "BURLINGTON",
+        "county": "Skagit",
+        "assignee": "Unassigned",
+        "color": "Grey",
+        "reports_location": "https://fortress.wa.gov/dshs/adsaapps/lookup/BHForms.aspx?lic=2786",
+        "service_disclosure": "",
+        "beds": "16",
+        "specialties": "",
+        "facility_poc": "Croney, Harold"
       }
     }
   ],
