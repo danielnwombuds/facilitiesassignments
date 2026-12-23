@@ -2831,31 +2831,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.340693,
-          48.473134
-        ]
-      },
-      "properties": {
-        "name": "Where The Heart Is",
-        "type": "Residential Care",
-        "subtype": "Assisted Living Facility",
-        "address": "410 S NORRIS ST, BURLINGTON, WA",
-        "city": "BURLINGTON",
-        "county": "Skagit",
-        "assignee": "Unassigned",
-        "color": "Grey",
-        "reports_location": "https://fortress.wa.gov/dshs/adsaapps/lookup/BHForms.aspx?lic=2780",
-        "service_disclosure": "",
-        "beds": "84",
-        "specialties": "",
-        "facility_poc": "Ly, Yaya"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -122.61509,
           48.500629
         ]
@@ -2999,6 +2974,31 @@
         "beds": "101",
         "specialties": "",
         "facility_poc": "Bowman, Catherine"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.340693,
+          48.473134
+        ]
+      },
+      "properties": {
+        "name": "Where The Heart Is",
+        "type": "Residential Care",
+        "subtype": "Assisted Living Facility",
+        "address": "410 S NORRIS ST, BURLINGTON, WA",
+        "city": "BURLINGTON",
+        "county": "Skagit",
+        "assignee": "Unassigned",
+        "color": "Grey",
+        "reports_location": "https://fortress.wa.gov/dshs/adsaapps/lookup/BHForms.aspx?lic=2780",
+        "service_disclosure": "",
+        "beds": "84",
+        "specialties": "",
+        "facility_poc": "Vick, Deborah"
       }
     }
   ],
