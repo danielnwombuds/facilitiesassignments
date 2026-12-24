@@ -2431,31 +2431,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.481513,
-          48.788715
-        ]
-      },
-      "properties": {
-        "name": "SPRING CREEK RETIREMENT & ASSISTED LIVING COMMUNITY",
-        "type": "Residential Care",
-        "subtype": "Assisted Living Facility",
-        "address": "223 EAST BAKERVIEW ROAD, BELLINGHAM, WA",
-        "city": "BELLINGHAM",
-        "county": "Whatcom",
-        "assignee": "Unassigned",
-        "color": "Grey",
-        "reports_location": "https://fortress.wa.gov/dshs/adsaapps/lookup/BHForms.aspx?lic=1913",
-        "service_disclosure": "",
-        "beds": "115",
-        "specialties": "",
-        "facility_poc": "Graham, Jennifer"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -122.603465,
           48.849427
         ]
@@ -2999,6 +2974,31 @@
         "beds": "84",
         "specialties": "",
         "facility_poc": "Vick, Deborah"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.481513,
+          48.788715
+        ]
+      },
+      "properties": {
+        "name": "SPRING CREEK RETIREMENT & ASSISTED LIVING COMMUNITY",
+        "type": "Residential Care",
+        "subtype": "Assisted Living Facility",
+        "address": "223 EAST BAKERVIEW ROAD, BELLINGHAM, WA",
+        "city": "BELLINGHAM",
+        "county": "Whatcom",
+        "assignee": "Unassigned",
+        "color": "Grey",
+        "reports_location": "https://fortress.wa.gov/dshs/adsaapps/lookup/BHForms.aspx?lic=1913",
+        "service_disclosure": "",
+        "beds": "115",
+        "specialties": "",
+        "facility_poc": "Whitmyer, Jennifer Z."
       }
     }
   ],
