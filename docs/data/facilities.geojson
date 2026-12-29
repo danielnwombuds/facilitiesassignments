@@ -2856,31 +2856,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.528218,
-          48.781358
-        ]
-      },
-      "properties": {
-        "name": "Bellingham Adult Family Homes 2",
-        "type": "Residential Care",
-        "subtype": "Adult Family Home",
-        "address": "3411 Hollywood Ave, Bellingham, WA",
-        "city": "Bellingham",
-        "county": "Whatcom",
-        "assignee": "Unassigned",
-        "color": "Grey",
-        "reports_location": "https://fortress.wa.gov/dshs/adsaapps/lookup/AFHForms.aspx?lic=759512",
-        "service_disclosure": "https://fortress.wa.gov/dshs/adsaapps/lookup/AFHServices.aspx?lic=759512",
-        "beds": "6",
-        "specialties": "Mental Health, Dementia",
-        "facility_poc": "ANTON, CONSTANTIN"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -122.318799,
           48.476008
         ]
@@ -2999,6 +2974,31 @@
         "beds": "115",
         "specialties": "",
         "facility_poc": "Whitmyer, Jennifer Z."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -122.528218,
+          48.781358
+        ]
+      },
+      "properties": {
+        "name": "Bellingham Adult Family Homes 2",
+        "type": "Residential Care",
+        "subtype": "Adult Family Home",
+        "address": "3411 Hollywood Ave, Bellingham, WA",
+        "city": "Bellingham",
+        "county": "Whatcom",
+        "assignee": "Unassigned",
+        "color": "Grey",
+        "reports_location": "https://fortress.wa.gov/dshs/adsaapps/lookup/AFHForms.aspx?lic=759512",
+        "service_disclosure": "https://fortress.wa.gov/dshs/adsaapps/lookup/AFHServices.aspx?lic=759512",
+        "beds": "6",
+        "specialties": "Mental Health, Dementia",
+        "facility_poc": "ANTON, CONSTANTIN"
       }
     }
   ],
