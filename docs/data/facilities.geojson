@@ -1131,56 +1131,6 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -122.496787,
-          48.799535
-        ]
-      },
-      "properties": {
-        "name": "Silverado Bellingham",
-        "type": "Residential Care",
-        "subtype": "Assisted Living Facility",
-        "address": "4400 Columbine Dr, Bellingham, WA",
-        "city": "Bellingham",
-        "county": "Whatcom",
-        "assignee": "Unassigned",
-        "color": "Grey",
-        "reports_location": "https://fortress.wa.gov/dshs/adsaapps/lookup/BHForms.aspx?lic=2517",
-        "service_disclosure": "",
-        "beds": "85",
-        "specialties": "",
-        "facility_poc": "Printy, Laura"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -122.660043,
-          48.291955
-        ]
-      },
-      "properties": {
-        "name": "Summer Hill Assisted Living",
-        "type": "Residential Care",
-        "subtype": "Assisted Living Facility",
-        "address": "165 SW 6th Ave, Oak Harbor, WA",
-        "city": "Oak Harbor",
-        "county": "Island",
-        "assignee": "Unassigned",
-        "color": "Grey",
-        "reports_location": "https://fortress.wa.gov/dshs/adsaapps/lookup/BHForms.aspx?lic=2676",
-        "service_disclosure": "",
-        "beds": "93",
-        "specialties": "",
-        "facility_poc": "Martin, Wendy"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
           -122.409389,
           48.778321
         ]
@@ -3003,7 +2953,7 @@
     }
   ],
   "metadata": {
-    "feature_count": 120,
+    "feature_count": 118,
     "skipped_rows": 0
   }
 }
